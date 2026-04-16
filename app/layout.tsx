@@ -45,14 +45,7 @@ export const metadata: Metadata = {
       "PBS Sucessão Patrimonial — Extinção Judicial de Dívidas Fiscais Prescritas",
     description:
       "Análise jurídica e contábil para identificar prescrição intercorrente em execuções fiscais federais. Tapejara/PR. OAB/PR 81.381.",
-    images: [
-      {
-        url: "/og-image.jpg",
-        width: 1200,
-        height: 630,
-        alt: "PBS Sucessão Patrimonial",
-      },
-    ],
+    // A imagem é gerada dinamicamente via app/opengraph-image.tsx
   },
   twitter: {
     card: "summary_large_image",
@@ -60,7 +53,6 @@ export const metadata: Metadata = {
       "PBS Sucessão Patrimonial — Extinção Judicial de Dívidas Fiscais Prescritas",
     description:
       "Análise jurídica e contábil para identificar prescrição intercorrente em execuções fiscais federais.",
-    images: ["/og-image.jpg"],
   },
   robots: {
     index: true,
