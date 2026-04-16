@@ -9,11 +9,12 @@
 # testing
 /coverage
 
-# next.js
+# next.js (legado — mantido por segurança)
 /.next/
 /out/
 
-# production
+# vite
+/dist
 /build
 
 # misc
