@@ -23,9 +23,7 @@ export const contatoSchema = z.object({
   processo: z.string().max(50).optional().or(z.literal("")),
   mensagem: z.string().max(2000).optional().or(z.literal("")),
   consentimento: z.literal(true, {
-    errorMap: () => ({
-      message: "Você precisa concordar com o tratamento dos dados",
-    }),
+    message: "Você precisa concordar com o tratamento dos dados",
   }),
 });
 
